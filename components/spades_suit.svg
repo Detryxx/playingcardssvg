@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 210 297"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   sodipodi:docname="spades_suit.svg"
+   xml:space="preserve"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"><sodipodi:namedview
+     id="namedview1"
+     pagecolor="#505050"
+     bordercolor="#ffffff"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="1"
+     inkscape:deskcolor="#505050"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.50835204"
+     inkscape:cx="-283.26826"
+     inkscape:cy="398.346"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" /><defs
+     id="defs1"><inkscape:path-effect
+       effect="mirror_symmetry"
+       start_point="50,0"
+       end_point="50,100"
+       center_point="50,50"
+       id="path-effect9"
+       is_visible="true"
+       lpeversion="1.2"
+       lpesatellites="#path9"
+       mode="free"
+       discard_orig_path="false"
+       fuse_paths="false"
+       oposite_fuse="false"
+       split_items="true"
+       split_open="false"
+       link_styles="false" /></defs><g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"><path
+       id="rect7"
+       style="stroke-width:0.293716"
+       d="M 70.402075,0 13.958492,56.443583 11.72607,58.676522 c -15.63476,15.63472 -15.63476,40.808862 0,56.443578 11.394351,11.39438 27.855285,14.48444 41.997953,9.27075 -0.741405,8.17482 -1.803362,15.37731 -3.321761,19.7156 -5.912461,12.84689 -30.000236,30.00023 -30.000236,30.00023 H 120.40212 c 0,0 -24.08777,-17.15334 -30.00023,-30.00023 -1.518429,-4.33837 -2.580356,-11.54111 -3.321764,-19.71611 4.440034,1.63671 9.108624,2.45514 13.776934,2.45514 10.20209,0 20.40363,-3.90802 28.22102,-11.72538 15.63475,-15.634746 15.63476,-40.808858 0,-56.443578 l -2.23242,-2.232939 z" /></g></svg>

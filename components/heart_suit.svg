@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 210 297"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   sodipodi:docname="heart_suit.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#505050"
+     bordercolor="#ffffff"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="1"
+     inkscape:deskcolor="#505050"
+     inkscape:document-units="mm"
+     inkscape:zoom="1.0167041"
+     inkscape:cx="344.74141"
+     inkscape:cy="566.04474"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <path
+       id="rect1"
+       style="fill:#ff0000;stroke:none;stroke-width:0.264999;fill-opacity:1"
+       d="m 2.3521284,166.89954 c -2.86041901,-2.86042 -6.8165049,-4.62497 -11.200107,-4.62497 -8.7672044,0 -15.8254354,7.05824 -15.8254354,15.82544 v 1.25188 c 0,31.65088 0,31.65088 0,31.65088 0,0 0,0 31.6508713,0 h 1.2518863 c 8.7672034,0 15.8254354,-7.05824 15.8254354,-15.82544 0,-8.76721 -7.058232,-15.82544 -15.8254354,-15.82544 H 6.9774573 v -1.25188 c 0,-4.3836 -1.7649098,-8.34005 -4.6253289,-11.20047 z"
+       transform="rotate(-45)"
+       sodipodi:nodetypes="ssscccssscss" />
+  </g>
+</svg>
